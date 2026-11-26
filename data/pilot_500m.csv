@@ -1,0 +1,3 @@
+timestamp,round,size_mb,pair_type,pair_id,position,condition,plaintext_bytes,uploaded_bytes,t_encrypt_s,t_upload_s,t_total_s
+2026-11-24T17:43:30,0,500,enc_vs_plain,enc_500_0,1,plain,524288000,524288000,0.0,324.871913,324.871913
+2026-11-24T17:48:51,0,500,enc_vs_plain,enc_500_0,2,encrypted,524288000,524288028,0.457767,319.409569,319.867336

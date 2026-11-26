@@ -1,0 +1,41 @@
+Experiment: AES-256-GCM and Google Drive upload time
+
+Common setup
+Laptop model: HP EliteBook 735 G5
+CPU: AMD Ryzen 3 PRO 2300U with Radeon Vega Mobile Gfx
+RAM: 16.0 GB
+Operating system: Windows 10 Pro
+Python version: Python 3.14.0
+cryptography: 50.0.2
+google-api-python-client: 2.202.0
+google-auth-oauthlib: 1.5.0
+google-auth: 2.63.1
+Phone and mobile network: Orange mobile data, 5G
+Connection: USB tethering
+Other network activity or apps paused: All
+Benchmark script version: benchmark.py
+Files generated: random test data
+
+Session 1
+Date: 2026-11-24
+Exact command start/end times: not recorded
+First/last CSV log timestamps: 18:02:56-19:11:29 (measurement-log timestamps, not command start/end)
+Command parameters: --sizes 1 10 100 500 --reps 4 --control-sizes 1 10 100 --control-reps 5 --out results_session1.csv
+Encrypted/plain pairs: 4 per size
+Plain/plain controls: 4 pairs per size at 1, 10, and 100 MiB
+Speed test before: not recorded
+Speed test after: not recorded
+Problems or deviations: none recorded
+CSV: results_session1.csv
+
+Session 2
+Date: 2026-11-26
+Exact command start/end times: not recorded
+First/last CSV log timestamps: 12:43:24-14:34:57 (measurement-log timestamps, not command start/end)
+Command parameters: --sizes 1 10 100 500 --reps 6 --control-sizes 1 10 100 --control-reps 6 --out results_session2.csv
+Encrypted/plain pairs: 6 per size
+Plain/plain controls: 6 pairs per size at 1, 10, and 100 MiB
+Speed test before: 10.12 Mbps (test time not recorded)
+Speed test after: 27.98 Mbps (test time not recorded)
+Problems or deviations: first attempt was interrupted when the computer slept; only the completed rerun was analyzed
+CSV: results_session2.csv
