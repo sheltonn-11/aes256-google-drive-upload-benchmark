@@ -42,15 +42,9 @@ python benchmark.py --sizes 1 10 100 500 --reps 6 --control-sizes 1 10 100 --con
 
 The first command produces four control pairs per control size because control runs occur inside the four main repetition rounds. The second produces six control pairs per control size.
 
-To regenerate the aggregate timing summary from the repository's raw data:
-
-```text
-python analysis/summarize.py data/results_session1.csv data/results_session2.csv
-```
-
 ## Data and Code Availability
 
-The benchmark script, raw measurements, requirements, session notes, and analysis script are available in this repository.
+The benchmark script, raw measurements, requirements, and session notes are available in this repository.
 
 ## Security and privacy
 
