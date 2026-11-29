@@ -13,7 +13,7 @@ How does encrypting files with AES-256 on the client device before upload change
 - `data/results_session1.csv` and `data/results_session2.csv` contain the main raw measurements.
 - `data/pilot_500m.csv` and `data/pilot_local_test.csv` are pilot measurements and are not included in the main results.
 - `session_notes.txt` records the device, network, test conditions, and deviations.
-- `analysis/summarize.py` computes paired timing summaries and plain-versus-plain control variation from the raw CSVs.
+
 
 ## Experimental setup and timing
 
